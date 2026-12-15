@@ -132,3 +132,4 @@ When summarizing multiple interviews, include the sample size, collection method
 ## Repository Guidance
 
 - [Repository overview](../README.md)
+- [Project-owner draft responses](../project-discovery/project-owner-draft-response.md) — provisional project intent, not user-research findings
