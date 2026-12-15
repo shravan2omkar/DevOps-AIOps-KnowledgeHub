@@ -1,204 +1,134 @@
-# Engineering Intelligence Platform Discovery Questionnaire
+# Engineering Intelligence Platform | Discovery Interview
 
-## Purpose and Status
+> **Purpose:** Learn where engineers lose time or confidence finding knowledge, diagnosing problems, and deciding what to do next.
+>
+> **Format:** 20-minute interview | **Use:** Ask the core questions, then choose one relevant role track.
 
-Use this questionnaire to learn how people in different engineering roles find knowledge, troubleshoot problems, and decide what support an Engineering Intelligence Platform should provide.
+This is a research instrument, not a skills test or incident report. **No participant responses have been collected.** Do not treat answers or examples here as evidence of product demand, technical findings, or business impact.
 
-- Status: Ready for review
-- Intended audience: Freshers through senior and leadership roles across engineering disciplines
-- Research status: No responses collected; this document is a research instrument, not evidence of user needs or outcomes
-- Example status: All example responses are `SYNTHETIC`
+## Interview Flow
 
-This is a discovery aid, not a skills test, performance assessment, incident report, or request for confidential operational evidence. Ask the shared questions first, then select only the relevant role tracks and experience lens. A 20-30 minute conversation can use a subset; a written survey can skip open-ended questions.
+| Time | Step | Outcome |
+|---|---|---|
+| 2 min | Set context | Role, experience lens, and work area |
+| 8 min | Explore the workflow | A task, trigger, current path, and point of friction |
+| 6 min | Select a role track | Evidence, decisions, and safeguards that matter |
+| 4 min | Playback | Confirm the summary and identify a next validation step |
 
-## Safe and Useful Responses
+```mermaid
+flowchart LR
+    A[Role and task] --> B[Current workflow]
+    B --> C[Evidence and uncertainty]
+    C --> D[Safe, useful outcome]
+```
 
-- Answer from your own experience where possible. Label estimates, opinions, and hypothetical situations clearly.
-- Use `Unknown` or `Not applicable` rather than guessing.
-- Do not include passwords, tokens, private URLs, customer or employee data, unapproved incident details, or other sensitive information.
-- If an operational example helps, use a sanitized or hypothetical description. Do not present synthetic material as a real incident.
-- Separate what you observed from what you think caused it. This questionnaire does not confirm root causes.
-- Participation and demographic details should be optional and handled under the organization's applicable privacy and research practices.
+## Before You Begin
 
-## Part 1 - Participant Context
+- Explain the purpose and how notes will be used; participation is voluntary.
+- Do not collect names, employer details, credentials, private URLs, customer data, or unapproved production evidence.
+- Ask for a sanitized or hypothetical example if specifics could expose sensitive information.
+- Label estimates and opinions. Separate what the participant observed from what they infer.
+- Use `Unknown` or `Not applicable` instead of guessing.
 
-Share only what is useful for understanding the response. A name, employer, team, location, and years of experience are not required.
+## 1. Participant Snapshot
 
-| Prompt | Response |
+Answer only what helps tailor the conversation. A person may have different experience levels in different domains.
+
+| Select or describe | Response |
 |---|---|
-| Current role or roles | |
-| Experience lens: learning / practitioner / advanced / senior or staff / leadership | |
-| Relevant disciplines: DevOps, DevSecOps, platform engineering, software, ML engineering, MLOps, AIOps, SRE, security, architecture, operations, other | |
-| Main systems or technologies (optional; versions only when relevant) | |
-| Work context: learning, build, deploy, operate, secure, incident response, architecture, leadership, other | |
+| Experience lens: fresher / learning / experienced / advanced / senior or staff / lead or architect | |
+| Role or discipline: DevOps / DevSecOps / platform / software / ML engineering / MLOps / AIOps / SRE / security / operations / leadership / other | |
+| Work area: learn / build / deploy / secure / operate / respond to incidents / design / lead | |
+| Technologies or environment (optional) | |
 
-Use the experience lens that best matches the topic. A person may be a fresher in one domain and an advanced practitioner in another.
+## 2. Core Questions
 
-## Part 2 - Shared Discovery Questions
+Ask these of everyone. Follow the respondent's experience rather than forcing every question.
 
-### A. Goals and Work
+### A. The work
 
 1. What engineering task or decision would you most like to make easier?
-   - Response:
-   - Example (`SYNTHETIC`): “I want to understand which checks to run when a service becomes unhealthy after a deployment.”
-2. How often does this task come up, and what usually triggers it?
-   - Response:
-   - Example (`SYNTHETIC`): “It comes up during practice labs and occasionally during a release; the trigger is a failed health check.”
-3. What would a useful outcome look like for you?
-   - Response:
-4. Which part is hardest, slowest, or most uncertain? Please distinguish your observation from your interpretation.
-   - Response:
+2. What usually triggers it, and how often does it come up?
+3. Walk me through how you handle it today. Where do you look, and who or what do you depend on?
 
-### B. Finding and Trusting Knowledge
+**Notes:** _[Add a short, anonymized summary]_
 
-5. Where do you look first today (documentation, runbooks, dashboards, source code, colleagues, tickets, search, or elsewhere)?
-   - Response:
-6. What makes guidance hard to find, understand, or apply?
-   - Response:
-7. What would help you judge whether guidance is trustworthy and relevant to your environment?
-   - Consider source links, owner, review date, product version, environment, evidence, limitations, or confidence.
-   - Response:
-8. What output would help most: a short explanation, learning path, decision tree, diagnostic checklist, runbook, diagram, dashboard, or another format?
-   - Response:
+### B. The friction
 
-### C. Troubleshooting and Evidence
+4. Which step is slowest, confusing, or least certain? What did you observe directly?
+5. What information is missing, hard to trust, out of date, or difficult to access?
 
-9. For a typical problem, what is the first signal you notice, and what evidence can you safely access?
-   - Consider logs, metrics, traces, events, deployment/change history, configuration, and dependency health.
-   - Response:
-10. How do you currently separate a symptom, a possible cause, and a confirmed finding?
-    - Response:
-11. What evidence would you need before deciding that a service or workflow has recovered?
-    - Response:
-12. What actions require approval, and what checks or rollback would make a suggested action safer?
-    - Response:
-13. What evidence is unavailable, difficult to interpret, or too sensitive to share? Do not paste the evidence itself.
-    - Response:
+**Notes:** _[Add a short, anonymized summary]_
 
-### D. Learning, Prevention, and Product Fit
+### C. The useful outcome
 
-14. What concept, workflow, or failure mode would you like to learn or practice next?
-    - Response:
-15. What should happen after a problem is resolved so that the same issue is less likely to recur?
-    - Response:
-16. What should an assistant or knowledge tool do when evidence is incomplete or contradictory?
-    - Response:
-17. What would make you stop trusting or using such a tool?
-    - Response:
-18. How could you tell whether the tool was useful? Name an observable signal, and explain how you would measure it without assuming a benefit in advance.
-    - Response:
+6. What would help most: an explanation, learning path, decision tree, diagnostic checklist, runbook, diagram, or another format?
+7. What evidence should support guidance, and what should the tool do when evidence is incomplete or conflicting?
+8. Which actions require human approval? What would convince you the task was completed safely?
 
-## Part 3 - Choose Relevant Experience Lenses
+**Notes:** _[Add a short, anonymized summary]_
 
-Use the lens that fits the respondent's experience with the subject, not a fixed job title.
+### D. The proof
 
-### Fresher or New to the Domain
+9. What observable signal would show that the tool helped? How could it be measured without assuming success in advance?
+10. What would make you distrust or stop using it?
 
-- Which terms, prerequisites, or system relationships are unclear?
-- What safe lab or example would help you learn without touching production?
-- How would you know that you understand the concept well enough to use it?
+**Notes:** _[Add a short, anonymized summary]_
 
-### Experienced Practitioner
+## 3. Choose a Role Track
 
-- Which recurring task or handoff consumes effort or creates uncertainty?
-- What do you already check, and what evidence changes your next decision?
-- Which existing guide or tool helps, and where does it fall short?
+Choose one or two tracks that fit the conversation; skip the rest.
 
-### Advanced, Senior, Staff, or Principal Engineer
+| Track | Ask this |
+|---|---|
+| **Fresher or new to the domain** | Which concept or prerequisite is unclear? What safe practice would help you explain it back? |
+| **Experienced, advanced, or senior engineer** | Which cross-system dependency or failure mode is hardest to reason about? What evidence changes your decision? |
+| **DevOps and delivery** | Where do build, release, infrastructure, or configuration workflows become difficult to investigate? |
+| **DevSecOps and security** | What context makes a security finding actionable, and what data must be redacted or excluded? |
+| **Platform engineering** | Which developer or operator journey should be more consistent or self-service? Where does the current path break down? |
+| **Software or ML engineering** | What code, data, model, or serving context is needed to reproduce and validate a problem? |
+| **MLOps** | Where is lifecycle visibility weakest: data, training, registry, release, serving, monitoring, or rollback? |
+| **AIOps** | Which signals should be correlated? How should uncertainty, false positives, and human approval be shown? |
+| **SRE or incident leadership** | What establishes impact and recovery? Where do handoffs, timelines, or prevention actions lose context? |
+| **Engineering lead, manager, or architect** | Which risk or investment decision needs better evidence, ownership, or governance? |
 
-- Which cross-system dependencies, failure modes, or trade-offs are difficult to reason about?
-- What evidence threshold do you expect before calling a cause confirmed or recommending action?
-- Which local fix could become a reusable pattern, standard, or prevention control?
+## 4. Example Responses
 
-### Engineering Lead, Manager, or Architect
+All examples below are **`SYNTHETIC`**: illustrative only, not statements from real users or reports of real incidents.
 
-- Which reliability, security, delivery, or knowledge risks need better visibility?
-- What decisions require an executive view, and what evidence would make that view actionable?
-- What governance, ownership, approval, or audit constraints should the platform respect?
+| Perspective | `SYNTHETIC` example |
+|---|---|
+| Fresher | “I can follow the steps, but I don’t understand why a readiness check changes traffic. A safe lab with expected output would help me explain it.” |
+| DevOps | “After a failed rollout, I need the deployed version, change history, and health signals together. A green pipeline alone doesn’t prove recovery.” |
+| DevSecOps | “Show the scanner and rule version, affected component, and validation status; keep secrets and personal data out of shared notes.” |
+| Platform engineer | “I want to know where the approved deployment path stops matching what teams need, and which guardrail or self-service step causes friction.” |
+| ML engineer / MLOps | “To reproduce a serving issue, I need links between the code, data, model version, configuration, and deployment—not a guessed cause.” |
+| AIOps / SRE | “Correlate the alert with nearby events, but show source links and uncertainty. Recommendations must not silently trigger production changes.” |
+| Senior / leadership | “Summarize service impact, evidence quality, decision owner, and remaining risk so I can decide what to fund or prevent next.” |
 
-## Part 4 - Role-Specific Tracks
+## 5. Close and Confirm
 
-Select one or more tracks. Skip tracks that do not apply.
+- “Have I summarized your workflow and the main gap accurately?”
+- “What did I miss or misunderstand?”
+- “Is there a safe, non-sensitive example or public source we should review next?”
 
-### DevOps and Delivery Engineering
+## Facilitator Notes
 
-- Where do build, release, infrastructure, or configuration workflows most often need investigation?
-- Which deployment signals and change records should be connected to troubleshooting guidance?
-- Which checks should be automated, and which actions must remain human-approved?
-
-### DevSecOps and Security Engineering
-
-- At which points in development or operations do security findings need better context or prioritization?
-- What provenance and evidence are needed to distinguish a verified exposure from a possible finding?
-- What data must be redacted, access-controlled, or excluded from collection?
-
-### Platform Engineering
-
-- Which developer or operator journeys should a platform make more consistent or self-service?
-- Where do golden paths, templates, APIs, or platform guardrails fail to meet real needs?
-- Which platform health, adoption, or reliability signals would be useful, and what are their limitations?
-
-### Software or ML Engineering
-
-- Which development, data, model, or serving workflow is hardest to debug?
-- What lineage or context (code, data, configuration, model, experiment, dependency) is needed to reproduce an issue?
-- How do you validate that a code, data, or model change behaves as intended?
-
-### MLOps
-
-- Where are model lifecycle workflows most difficult: data validation, training, registry, release, serving, monitoring, or rollback?
-- Which metadata and lineage are needed to compare a deployed model with its approved version?
-- How do you detect and investigate model quality changes, drift, or pipeline failures?
-
-### AIOps
-
-- Which signals or events should be correlated, and what context is needed to avoid misleading relationships?
-- How should uncertainty, conflicting signals, false positives, and operator feedback be represented?
-- Which recommendations may be read-only, and what must never execute without explicit human approval?
-
-### SRE, Operations, or Incident Leadership
-
-- Which signals establish impact, scope, timeline, and service health during an incident?
-- Where do escalation, handoffs, or stakeholder updates lose important context?
-- What independent checks, observation period, and prevention follow-up are needed for closure?
-
-## Part 5 - Optional Example Responses
-
-These are illustrative only. They are `SYNTHETIC`, do not describe a real person, company, system, or incident, and should not be used as evidence that users have these needs.
-
-### `SYNTHETIC` - Fresher learning need
-
-> “I can follow a Kubernetes tutorial, but I do not yet understand how a readiness probe differs from a process being alive. A small diagram and a safe lab with expected outputs would help. I would verify my understanding by explaining which signal removes a pod from service traffic.”
-
-### `SYNTHETIC` - Senior DevOps workflow
-
-> “When a release fails its health check, I need the deployed version, rollout events, application health signals, and recent configuration changes in one investigation path. A green pipeline alone is not proof of recovery. Any rollback should remain an approved operator action.”
-
-### `SYNTHETIC` - DevSecOps evidence and privacy
-
-> “A finding is more useful when it links to the affected component, scanner and rule version, timestamp, and validation status. The tool should mask credentials and avoid copying request payloads or personal data into shared knowledge.”
-
-### `SYNTHETIC` - MLOps or AIOps uncertainty
-
-> “If a model-quality alert coincides with a data-pipeline change, show both as possible leads with timestamps and source links. Do not claim the change caused the alert until a test or stronger evidence supports that conclusion.”
-
-## Part 6 - Research Notes (Facilitator)
-
-Use this section only to summarize responses after collection. Do not convert an individual opinion into a population-level finding.
+Complete after the conversation. Keep the participant's words distinct from analysis.
 
 | Field | Notes |
 |---|---|
-| Collection date range and method | |
-| Participant count and role/experience coverage | |
-| Consent/privacy constraints and redactions applied | |
-| Recurring need or workflow (with response references) | |
-| Conflicting responses or unanswered questions | |
-| Evidence quality and limits | |
-| Follow-up validation needed | |
-| Decision made, owner, and review date | |
+| Response ID (anonymous) and date | |
+| Role and experience lens | |
+| Task and trigger | |
+| Observed friction (self-reported) | |
+| Evidence or access gap | |
+| Desired outcome and safety boundary | |
+| Contradictions or unknowns | |
+| Next validation step and owner | |
 
-Report the sample size, collection method, and limitations alongside any summary. Treat responses as self-reported research input, not verified incident evidence, technical validation, or proof of product impact. Record themes and decisions separately from source responses, preserve privacy, and do not claim saturation or broad demand without a suitable research basis.
+When summarizing multiple interviews, include the sample size, collection method, and limitations. A single response is a lead to investigate, not proof of broad demand, root cause, or product impact.
 
-## Related Guidance
+## Repository Guidance
 
 - [Repository overview](../README.md)
