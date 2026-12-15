@@ -37,7 +37,7 @@ Answer only what helps tailor the conversation. A person may have different expe
 | Select or describe | Response |
 |---|---|
 | Experience lens: fresher / learning / experienced / advanced / senior or staff / lead or architect | |
-| Role or discipline: DevOps / DevSecOps / platform / software / ML engineering / MLOps / AIOps / SRE / security / operations / leadership / other | |
+| Role or discipline: DevOps / DevSecOps / platform / software / AI/LLM engineering / ML engineering / MLOps / AIOps / SRE / security / operations / leadership / other | |
 | Work area: learn / build / deploy / secure / operate / respond to incidents / design / lead | |
 | Technologies or environment (optional) | |
 
@@ -87,6 +87,7 @@ Choose one or two tracks that fit the conversation; skip the rest.
 | **DevSecOps and security** | What context makes a security finding actionable, and what data must be redacted or excluded? |
 | **Platform engineering** | Which developer or operator journey should be more consistent or self-service? Where does the current path break down? |
 | **Software or ML engineering** | What code, data, model, or serving context is needed to reproduce and validate a problem? |
+| **AI/LLM engineering** | How do you evaluate and ground AI-assisted outputs? What version, source, quality signal, fallback, or approval context is essential? |
 | **MLOps** | Where is lifecycle visibility weakest: data, training, registry, release, serving, monitoring, or rollback? |
 | **AIOps** | Which signals should be correlated? How should uncertainty, false positives, and human approval be shown? |
 | **SRE or incident leadership** | What establishes impact and recovery? Where do handoffs, timelines, or prevention actions lose context? |
@@ -103,6 +104,7 @@ All examples below are **`SYNTHETIC`**: illustrative only, not statements from r
 | DevSecOps | “Show the scanner and rule version, affected component, and validation status; keep secrets and personal data out of shared notes.” |
 | Platform engineer | “I want to know where the approved deployment path stops matching what teams need, and which guardrail or self-service step causes friction.” |
 | ML engineer / MLOps | “To reproduce a serving issue, I need links between the code, data, model version, configuration, and deployment—not a guessed cause.” |
+| AI/LLM engineer | “For an assistant answer, show the retrieved sources and evaluation context, and make uncertainty and fallback behavior visible.” |
 | AIOps / SRE | “Correlate the alert with nearby events, but show source links and uncertainty. Recommendations must not silently trigger production changes.” |
 | Senior / leadership | “Summarize service impact, evidence quality, decision owner, and remaining risk so I can decide what to fund or prevent next.” |
 

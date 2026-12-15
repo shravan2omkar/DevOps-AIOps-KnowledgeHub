@@ -43,6 +43,7 @@ These are prompts for discovery, not claims about what people need.
 | DevSecOps and security | Finding provenance, affected scope, redaction, and approval boundaries |
 | Platform engineering | Developer workflows, self-service paths, and guardrail friction |
 | Software or ML engineering | Reproducibility across code, data, model, configuration, and serving |
+| AI/LLM engineering | Grounded outputs, retrieval provenance, evaluation, uncertainty, and safe fallbacks |
 | MLOps | Pipeline and model lineage across validation, registry, release, monitoring, and rollback |
 | AIOps | Signal provenance, uncertainty, false positives, operator feedback, and human control |
 | SRE and incident leadership | Impact, timeline, recovery evidence, handoffs, and prevention follow-up |
