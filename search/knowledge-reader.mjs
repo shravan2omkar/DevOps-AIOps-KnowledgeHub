@@ -1,6 +1,6 @@
-import { marked } from "../node_modules/marked/lib/marked.esm.js";
-import DOMPurifyModule from "../node_modules/dompurify/dist/purify.es.mjs";
-import mermaid from "../node_modules/mermaid/dist/mermaid.esm.min.mjs";
+import { marked } from "https://esm.sh/marked@18";
+import DOMPurifyModule from "https://esm.sh/dompurify@3";
+import mermaid from "https://esm.sh/mermaid@13";
 
 import {
   getAdjacentTopics,
