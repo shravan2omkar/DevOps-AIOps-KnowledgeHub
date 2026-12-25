@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "scripts": {
+    "test:search": "node --test tests/test_troubleshooting_core.mjs tests/test_visual_learning.mjs tests/test_knowledge_reader.mjs tests/test_portal_transformation.mjs"
+  },
+  "dependencies": {
+    "dompurify": "3.5.1",
+    "marked": "18.4.2",
+    "mermaid": "13.0.0"
+  }
+}

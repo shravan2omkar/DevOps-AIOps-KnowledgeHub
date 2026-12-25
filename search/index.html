@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive Engineering Intelligence Platform for visual JDK and HTTP learning, simulated troubleshooting, and evidence-grounded operations.">
+  <title>Engineering Intelligence Platform | DevOps-AIOps KnowledgeHub</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand-row">
+      <a class="brand" href="?view=home" data-nav-view="home">
+        <span class="brand-mark" aria-hidden="true">EI</span>
+        <span>Engineering Intelligence</span>
+      </a>
+      <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-pressed="false">Dark theme</button>
+    </div>
+    <nav class="primary-nav" aria-label="Primary navigation">
+      <a href="?view=home" data-nav-view="home">HOME</a>
+      <a href="?view=learn" data-nav-view="learn">LEARN</a>
+      <a href="?view=troubleshoot" data-nav-view="troubleshoot">TROUBLESHOOT</a>
+      <a href="?view=visual-labs" data-nav-view="visual-labs">VISUAL LABS</a>
+      <a href="?view=explorer" data-nav-view="explorer">KNOWLEDGE EXPLORER</a>
+      <a href="?view=architecture" data-nav-view="architecture">ARCHITECTURE</a>
+      <a href="?view=prevention" data-nav-view="prevention">PREVENTION</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">DEVOPS · AIOPS · SRE · VISUAL ENGINEERING INTELLIGENCE</p>
+      <h1 id="page-title">Learn visually. Troubleshoot with evidence.</h1>
+      <p>Explore interactive JDK and HTTP learning pathways, controllable engineering animations, simulated failure labs, clickable system architecture, and source-linked knowledge records. This local platform does not inspect live infrastructure or claim automated root cause.</p>
+    </section>
+
+    <fieldset class="learning-level-selector" aria-describedby="learning-level-description">
+      <legend>Choose your learning level</legend>
+      <p class="learning-level-help">Switching levels immediately adapts explanations, architecture depth, animations, simulations, and troubleshooting across the platform.</p>
+      <div class="learning-level-options">
+        <div class="learning-level-option" data-level="beginner">
+          <input id="learning-level-beginner" name="guide-audience" type="radio" value="beginner">
+          <label for="learning-level-beginner">
+            <span class="learning-level-heading">
+              <span>BEGINNER / FRESHER</span>
+              <span class="learning-level-selected" aria-hidden="true">Selected</span>
+            </span>
+            <span class="learning-level-summary">Learn terminology, visual analogies, commands, and expected observations.</span>
+          </label>
+        </div>
+        <div class="learning-level-option" data-level="engineer">
+          <input id="learning-level-engineer" name="guide-audience" type="radio" value="engineer" checked>
+          <label for="learning-level-engineer">
+            <span class="learning-level-heading">
+              <span>ENGINEER</span>
+              <span class="learning-level-selected" aria-hidden="true">Selected</span>
+            </span>
+            <span class="learning-level-summary">Run diagnostic workflows, interpret logs/errors, compare hypotheses, and validate recovery.</span>
+          </label>
+        </div>
+        <div class="learning-level-option" data-level="advanced">
+          <input id="learning-level-advanced" name="guide-audience" type="radio" value="advanced">
+          <label for="learning-level-advanced">
+            <span class="learning-level-heading">
+              <span>ADVANCED / SRE</span>
+              <span class="learning-level-selected" aria-hidden="true">Selected</span>
+            </span>
+            <span class="learning-level-summary">Analyze failure propagation, evidence reliability, rollout gates, and preventive controls.</span>
+          </label>
+        </div>
+      </div>
+      <p id="learning-level-description" class="learning-level-description" role="status" aria-live="polite" aria-atomic="true"></p>
+    </fieldset>
+
+    <section id="learning-journey-bar" class="learning-journey-bar" aria-label="Guided 7-stage learning journey"></section>
+
+    <section id="qa-assistant-container" class="qa-assistant-panel" data-view-section="home explorer" aria-label="Intelligent Evidence-Based Question Answering"></section>
+
+    <section id="home-dashboard" class="home-dashboard" data-view-section="home" aria-label="Platform Home Overview"></section>
+
+    <section id="jdk-journey-panel" class="jdk-journey-panel" data-view-section="learn" aria-label="JDK Interactive Learning Pathway"></section>
+
+    <section id="topic-reader" class="topic-reader" data-view-section="learn" aria-labelledby="topic-reader-title" hidden>
+      <div class="topic-reader-heading">
+        <div>
+          <p class="eyebrow">LEARN / HTML KNOWLEDGE READER</p>
+          <p id="topic-breadcrumb" class="topic-breadcrumb"></p>
+          <h2 id="topic-reader-title">Knowledge topic</h2>
+        </div>
+        <div class="topic-reader-top-actions">
+          <button id="reader-back-to-learn" class="secondary-button" type="button">Back to Topic Hub</button>
+          <a id="topic-source-link" class="secondary-button" target="_blank" rel="noopener noreferrer">View source Markdown</a>
+        </div>
+      </div>
+      <p id="topic-reader-summary" class="topic-reader-summary"></p>
+      <div class="topic-metadata" aria-label="Topic quality status">
+        <span id="topic-category" class="badge"></span>
+        <span id="topic-scenario" class="badge scenario"></span>
+        <span id="topic-content-status" class="badge"></span>
+        <span id="topic-test-status" class="badge"></span>
+        <span id="topic-evidence-status" class="badge"></span>
+      </div>
+      <p id="topic-readiness-note" class="topic-readiness-note" role="note"></p>
+      <section class="topic-level-intro" aria-labelledby="topic-level-title">
+        <h3 id="topic-level-title"></h3>
+        <p id="topic-level-description"></p>
+      </section>
+      <article class="topic-learning-step" aria-labelledby="topic-step-title">
+        <div class="topic-step-heading">
+          <div>
+            <p id="topic-step-count" class="eyebrow"></p>
+            <h3 id="topic-step-title"></h3>
+          </div>
+          <div class="topic-step-actions">
+            <button id="topic-previous-step" class="secondary-button" type="button">Previous learning step</button>
+            <button id="topic-next-step" class="primary-button" type="button">Next learning step</button>
+          </div>
+        </div>
+        <div id="topic-step-content" class="topic-step-content"></div>
+      </article>
+      <section id="topic-visuals" class="topic-visuals" aria-labelledby="topic-visuals-title">
+        <h3 id="topic-visuals-title">Visual explanation</h3>
+        <div id="topic-curated-visual" class="topic-curated-visual"></div>
+        <div id="topic-mermaid-visuals" class="topic-mermaid-visuals"></div>
+        <p id="topic-visual-coverage" class="topic-visual-coverage"></p>
+      </section>
+      <div class="topic-related-grid">
+        <section aria-labelledby="topic-related-title">
+          <h3 id="topic-related-title">Related knowledge</h3>
+          <ul id="topic-related-links" class="reference-list"></ul>
+        </section>
+        <section aria-labelledby="topic-technical-sources-title">
+          <h3 id="topic-technical-sources-title">Technical sources</h3>
+          <ul id="topic-technical-sources" class="reference-list"></ul>
+        </section>
+      </div>
+      <nav class="topic-adjacent-navigation" aria-label="Adjacent indexed topics">
+        <a id="topic-previous" class="secondary-button"></a>
+        <a id="topic-next" class="secondary-button"></a>
+      </nav>
+    </section>
+
+    <section class="guided-panel" data-view-section="troubleshoot" aria-labelledby="guided-title">
+      <div class="guided-heading">
+        <div>
+          <p class="eyebrow">EVIDENCE-LED GOAT WORKFLOW</p>
+          <h2 id="guided-title">Guided troubleshooting</h2>
+        </div>
+        <span class="badge">Local knowledge only</span>
+      </div>
+      <p class="guided-intro">Select a technology and problem, choose your learning depth, then move through evidence gathering, analysis, safe action, validation, and prevention.</p>
+
+      <div class="guide-controls">
+        <label>
+          <span>Search for an error or problem</span>
+          <input id="guide-search" type="search" autocomplete="off" placeholder="Try “JDK drift”, “502”, or “service unavailable”">
+        </label>
+        <label>
+          <span>Affected technology</span>
+          <select id="guide-technology">
+            <option value="java-linux">Java / Linux</option>
+            <option value="http">HTTP</option>
+          </select>
+        </label>
+        <label>
+          <span>Problem</span>
+          <select id="guide-problem" aria-describedby="guide-status"></select>
+        </label>
+      </div>
+      <p id="guide-status" class="guide-status" role="status" aria-live="polite">Loading guided troubleshooting records…</p>
+
+      <div class="guide-workspace">
+        <nav id="guide-steps" class="guide-steps" aria-label="Troubleshooting stages"></nav>
+        <article class="guide-stage" aria-labelledby="guide-stage-title">
+          <div class="guide-stage-heading">
+            <div>
+              <p id="guide-stage-count" class="eyebrow">Step 1 of 6</p>
+              <h3 id="guide-stage-title">Understand the symptom</h3>
+            </div>
+            <div class="guide-stage-actions">
+              <button id="guide-previous" class="secondary-button" type="button">Previous</button>
+              <button id="guide-next" class="primary-button" type="button">Next</button>
+            </div>
+          </div>
+          <p id="guide-stage-lens" class="guide-lens"></p>
+          <div id="guide-stage-content" class="guide-stage-content"></div>
+          <p id="guide-source-links" class="guide-source-link"></p>
+        </article>
+      </div>
+
+      <section id="visual-learning" class="visual-learning" aria-labelledby="visual-learning-title">
+        <div class="visual-learning-heading">
+          <div>
+            <p class="eyebrow">VISUAL LEARNING JOURNEY</p>
+            <h3 id="visual-learning-title">Conceptual system view</h3>
+          </div>
+          <span id="visual-learning-kind" class="visual-model-kind"></span>
+        </div>
+        <p id="visual-learning-overview" class="visual-learning-overview"></p>
+        <p class="visual-evidence-note" role="note">
+          <span id="visual-learning-label" class="visual-evidence-label">KNOWN_FACT</span>
+          <span id="visual-learning-evidence"></span>
+        </p>
+        <p id="visual-status-fact" class="visual-status-fact" role="note" hidden></p>
+        <div id="visual-learning-lanes" class="visual-learning-lanes" aria-label="Visual learning flow"></div>
+        <section id="visual-learning-decision" class="visual-decision" aria-labelledby="visual-learning-question-title">
+          <h4 id="visual-learning-question-title">Choose an evidence-based next step</h4>
+          <p id="visual-learning-question" class="visual-decision-question"></p>
+          <ol id="visual-learning-options" class="visual-decision-options"></ol>
+        </section>
+        <div class="visual-learning-sources">
+          <h4>Sources and evidence limits</h4>
+          <p>Expand a flow item for its explanation and open the HTML topic in the reader. Each topic also provides a separate source Markdown action. These are conceptual models, not live system observations or confirmed root causes.</p>
+          <ul id="visual-learning-sources" class="visual-source-links"></ul>
+        </div>
+      </section>
+
+      <details class="evidence-quality" open>
+        <summary>Evidence quality, confidence, and references</summary>
+        <p class="evidence-caveat">The records below are knowledge sources, not live operational evidence. The interface does not claim a root cause. Treat all diagnostic assumptions as hypotheses until supported by authorized evidence.</p>
+        <div id="guide-evidence-groups" class="evidence-groups"></div>
+      </details>
+    </section>
+
+    <section id="scenario-simulator-container" class="simulator-panel" data-view-section="troubleshoot" aria-label="Interactive Educational Scenario Simulator"></section>
+
+    <section id="visual-labs-container" class="visual-labs-panel" data-view-section="visual-labs" aria-label="Animated Engineering Visual Labs"></section>
+
+    <section class="explorer-wrapper" data-view-section="explorer" aria-label="Knowledge Explorer">
+      <section class="search-panel" aria-label="Knowledge search">
+        <div class="explorer-header">
+          <p class="eyebrow">KNOWLEDGE EXPLORER · FULL REPOSITORY INDEX</p>
+          <h2>Explore all engineering records in HTML</h2>
+          <p class="explorer-intro">Every topic opens directly in the formatted HTML Topic Reader at your chosen learning level, with a separate View Source Markdown option.</p>
+        </div>
+        <label class="sr-only" for="query">Search by symptom, error, technology, or concept</label>
+        <div class="query-row">
+          <input id="query" type="search" autocomplete="off" placeholder="Try “DNS failure”, “HTTP 502”, or “JDK version drift”">
+          <button id="clear" class="clear-button" type="button">Clear</button>
+        </div>
+        <div class="filters">
+          <label>
+            <span>Knowledge area</span>
+            <select id="category">
+              <option value="">All areas</option>
+            </select>
+          </label>
+          <label>
+            <span>Scenario label</span>
+            <select id="scenario">
+              <option value="">All labels</option>
+              <option value="REAL">REAL</option>
+              <option value="RECONSTRUCTED">RECONSTRUCTED</option>
+              <option value="SYNTHETIC">SYNTHETIC</option>
+              <option value="KNOWN_FACT">KNOWN_FACT</option>
+              <option value="UNVERIFIED">UNVERIFIED</option>
+              <option value="UNCLASSIFIED">Not classified</option>
+            </select>
+          </label>
+        </div>
+        <p id="result-count" class="result-count" role="status" aria-live="polite">Loading searchable knowledge…</p>
+      </section>
+
+      <section id="results" class="results" aria-label="Search results"></section>
+      <p class="evidence-note">Search helps locate source material; it does not confirm incident facts or replace evidence review.</p>
+    </section>
+
+    <section id="architecture-explorer-container" class="architecture-panel" data-view-section="architecture" aria-label="Clickable System Architecture Explorer"></section>
+
+    <section id="prevention-container" class="prevention-panel" data-view-section="prevention" aria-label="Prevention and Reliability Controls"></section>
+
+    <section id="governance-console-container" class="governance-panel" data-view-section="prevention" aria-label="Knowledge Gap and Candidate Governance"></section>
+
+    <section id="privacy-consent-container" class="privacy-consent-panel" aria-label="Privacy and Analytics Consent Controls"></section>
+  </main>
+</body>
+</html>

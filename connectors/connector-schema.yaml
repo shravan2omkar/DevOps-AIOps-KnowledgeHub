@@ -1,0 +1,29 @@
+connector_id:
+name:
+purpose:
+environment:
+category: git | cicd | logs | metrics | kubernetes | itsm | cloud | communication | remediation
+mode: read-only | human-approved-mutation
+authentication:
+  type:
+  secret_reference:
+target_allowlist: []
+time_range:
+collection_method:
+rate_limit:
+provenance:
+  source_owner:
+  collector:
+  collected_at:
+  evidence_state: REAL | RECONSTRUCTED | SYNTHETIC | KNOWN_FACT | UNVERIFIED
+redaction:
+  fields: []
+  policy:
+audit:
+  destination:
+  retained_for:
+stop_conditions: []
+rollback: ""
+validation:
+owner:
+status: planned | configured | tested | approved | deprecated

@@ -1,0 +1,49 @@
+connector_id:
+name:
+category: git | cicd | monitoring | logging | tracing | kubernetes | cloud | itsm | cmdb | communication | secrets | runbook | database | identity
+mode: read-only | human-approved-mutation
+environment:
+scope:
+allowlist:
+  targets: []
+  resources: []
+authentication:
+  type:
+  secret_reference:
+  least_privilege:
+  refresh_method:
+capabilities:
+  collect:
+  correlate:
+  recommend:
+  validate:
+  mutate:
+limits:
+  rate_limit:
+  timeout:
+  retry:
+  pagination:
+  max_time_range:
+normalization:
+  evidence_schema:
+  timestamp_format: UTC
+  redaction:
+  provenance:
+freshness:
+  collection_interval:
+  stale_after:
+failure_behavior:
+  partial_collection:
+  unauthorized:
+  unavailable:
+mutation:
+  approval_required:
+  preconditions:
+  stop_conditions:
+  rollback:
+  audit_destination:
+audit:
+  log_location:
+  retention:
+  owner:
+status: planned | configured | tested | approved | production | deprecated

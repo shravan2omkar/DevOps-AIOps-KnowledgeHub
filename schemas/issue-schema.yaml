@@ -1,0 +1,75 @@
+issue_id:
+title:
+scenario: REAL | RECONSTRUCTED | SYNTHETIC | KNOWN_FACT | UNVERIFIED
+category:
+technology:
+version:
+environment:
+error_or_warning:
+detection_method:
+severity:
+status:
+owner:
+evidence_state:
+test_status:
+business_impact:
+customer_impact:
+technical_impact:
+affected_scope:
+symptoms:
+evidence:
+  - evidence_id:
+    source:
+    collected_at:
+    proves:
+    limitation:
+    redaction:
+commands:
+expected_output:
+output_interpretation:
+goat:
+  gather:
+  observe:
+  analyze:
+  take_action:
+hypotheses:
+  - name:
+    supporting_evidence:
+    contrary_evidence:
+    confidence:
+root_cause:
+  technical:
+  process:
+  human:
+  confidence:
+resolution:
+  immediate:
+  permanent:
+  rollback:
+validation:
+prevention:
+  - control:
+    owner:
+    due_date:
+    status:
+    residual_risk:
+automation_candidate:
+  candidate: true | false
+  detection:
+  diagnosis:
+  remediation:
+  human_approval_required:
+visual_evidence:
+references:
+  - uri:
+    source_type:
+    publisher:
+    published_at:
+    accessed_at:
+    applicable_version:
+    scope_coverage:
+    trust_assessment: strong | moderate | weak | unverified
+    freshness:
+    evidence_quality:
+    operational_value:
+    limitations:

@@ -1,0 +1,203 @@
+Read MASTER_EXECUTION_SYSTEM.md completely and follow it strictly.
+
+The repository goal is:
+
+1. Help freshers learn.
+2. Help engineers troubleshoot.
+3. Capture real operational experience.
+4. Create reusable engineering intelligence.
+5. Enable automation.
+6. Create future AI knowledge.
+
+You are acting as:
+
+- Principal Platform Engineer
+- Principal SRE
+- Engineering Manager
+- Knowledge Engineer
+- AIOps Architect
+
+Do not create a single document.
+
+Build a complete knowledge chain for the topic.
+
+TOPIC:
+
+Enterprise JDK Lifecycle Management using Ansible
+
+KNOWN FACTS:
+
+- Linux environment
+- 6000+ managed endpoints
+- Enterprise JDK lifecycle management
+- Ansible automation
+- Removal of unsupported JDK versions
+- Symlink preservation
+- Compliance improvement
+- Audit readiness improvement
+- Standardization
+- 1000+ engineering hours saved annually
+- Part of 37 continuous improvement initiatives
+
+RULES:
+
+- Distinguish FACT, ASSUMPTION and UNKNOWN.
+- Never invent evidence.
+- Never fabricate logs.
+- Never fabricate timelines.
+- Never fabricate business metrics.
+- Mark unavailable information as UNKNOWN.
+- Use real enterprise operational thinking.
+- Use practical explanations suitable for freshers.
+- Use engineering reasoning suitable for senior engineers.
+- Use governance suitable for future AI systems.
+
+Generate ALL repository artifacts below.
+
+------------------------------------------------------------------
+
+ARTIFACT 1
+
+01-fundamentals/linux/jdk-lifecycle-management.md
+
+Include:
+
+- What is Java?
+- What is JDK?
+- Why organizations manage JDK versions
+- Runtime risks
+- Compliance concerns
+- Standardization
+- Beginner concepts
+- Intermediate concepts
+- Advanced concepts
+- Architecture diagrams using text
+- Common misconceptions
+- Troubleshooting starter examples
+- Interview questions
+
+------------------------------------------------------------------
+
+ARTIFACT 2
+
+02-troubleshooting/linux/jdk-version-drift.md
+
+Include:
+
+- Symptoms
+- Common failures
+- Evidence
+- Commands
+- Expected output
+- Interpretation
+- GOAT methodology
+- Validation
+- Prevention
+- Related incidents
+
+------------------------------------------------------------------
+
+ARTIFACT 3
+
+05-patterns/configuration/jdk-version-drift.md
+
+Include:
+
+- Failure pattern
+- Early warning signs
+- Detection methods
+- Operational impact
+- Human errors
+- Prevention controls
+- Related incidents
+
+------------------------------------------------------------------
+
+ARTIFACT 4
+
+06-runbooks/jdk-standardization-runbook.md
+
+Include:
+
+- Preconditions
+- Evidence collection
+- Validation steps
+- Rollback steps
+- Approvals
+- Escalation criteria
+
+------------------------------------------------------------------
+
+ARTIFACT 5
+
+07-automation/ansible-jdk-lifecycle-management.md
+
+Include:
+
+- Problem solved
+- Automation approach
+- Inputs
+- Outputs
+- Risks
+- Validation
+- Rollback
+- Audit considerations
+
+------------------------------------------------------------------
+
+ARTIFACT 6
+
+08-prevention/jdk-compliance-control.md
+
+Include:
+
+- Failure modes prevented
+- Monitoring
+- Alerting
+- Reporting
+- Compliance validation
+- Ownership
+
+------------------------------------------------------------------
+
+ARTIFACT 7
+
+09-leadership/jdk-standardization-lessons.md
+
+Include:
+
+- Business lessons
+- Technical lessons
+- Risk management lessons
+- Stakeholder lessons
+- Governance lessons
+- Continuous improvement lessons
+
+------------------------------------------------------------------
+
+ARTIFACT 8
+
+10-ai/jdk-lifecycle-knowledge-record.md
+
+Include:
+
+- Facts
+- Assumptions
+- Unknowns
+- Evidence requirements
+- AI retrieval metadata
+- Confidence requirements
+- Questions AI should answer
+- Questions AI must never answer without evidence
+
+------------------------------------------------------------------
+
+At the end provide:
+
+1. Portfolio value
+2. Leadership value
+3. Engineering value
+4. Interview value
+5. AI value
+
+Explain how this topic contributes to the Engineering Intelligence Platform.

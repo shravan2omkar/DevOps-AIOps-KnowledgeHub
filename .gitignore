@@ -1,0 +1,16 @@
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
+*.log
+.env
+coverage/
+.terraform/
+*.tfstate
+venv/
+.venv/
+chroma/
+faiss_index/
+models/
+ollama_models/

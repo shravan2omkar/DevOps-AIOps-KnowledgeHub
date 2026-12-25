@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "timeout_seconds": 8,
+  "max_response_bytes": 1048576,
+  "min_interval_seconds": 2,
+  "allowed_query_adapters": [
+    {
+      "id": "mdn-web-docs",
+      "name": "MDN Web Docs",
+      "domain_category": "HTTP & Web Protocols",
+      "authority": "official_documentation",
+      "adapter": "mdn_search",
+      "enabled": true,
+      "endpoint": "https://developer.mozilla.org/api/v1/search",
+      "allowed_host": "developer.mozilla.org",
+      "homepage": "https://developer.mozilla.org/",
+      "keywords": ["http", "500", "502", "503", "504", "429", "tls", "cors", "header", "gateway", "status", "retry-after", "dns", "web", "browser", "rest", "api"]
+    },
+    {
+      "id": "microsoft-learn-search",
+      "name": "Microsoft Learn Official Documentation",
+      "domain_category": "Cloud, Linux, Windows & DevOps",
+      "authority": "official_documentation",
+      "adapter": "microsoft_learn_search",
+      "enabled": true,
+      "endpoint": "https://learn.microsoft.com/api/search",
+      "allowed_host": "learn.microsoft.com",
+      "homepage": "https://learn.microsoft.com/",
+      "keywords": ["azure", "powershell", "windows", "aks", "kubernetes", "devops", "linux", "terraform", "docker", "container", "iam", "entra", "dns", "java", "jdk", "ci", "cd"]
+    },
+    {
+      "id": "stackexchange-stackoverflow",
+      "name": "Stack Overflow (Community Supplementary)",
+      "domain_category": "Community Troubleshooting",
+      "authority": "community_supplementary",
+      "adapter": "stackexchange_advanced",
+      "enabled": true,
+      "endpoint": "https://api.stackexchange.com/2.3/search/advanced",
+      "allowed_host": "api.stackexchange.com",
+      "site": "stackoverflow",
+      "homepage": "https://stackoverflow.com/",
+      "keywords": []
+    },
+    {
+      "id": "github-issues-search",
+      "name": "GitHub Public Issues (Supplementary)",
+      "domain_category": "Open Source Issues",
+      "authority": "community_supplementary",
+      "adapter": "github_issues",
+      "enabled": true,
+      "endpoint": "https://api.github.com/search/issues",
+      "allowed_host": "api.github.com",
+      "homepage": "https://docs.github.com/",
+      "keywords": []
+    }
+  ],
+  "official_reference_catalog": [
+    {
+      "id": "kubernetes-docs",
+      "name": "Kubernetes Official Documentation",
+      "category": "DevOps / Containers",
+      "homepage": "https://kubernetes.io/docs/",
+      "keywords": ["kubernetes", "k8s", "pod", "crashloopbackoff", "oomkilled", "ingress", "kubectl", "service", "endpoints", "helm"],
+      "api_available": false,
+      "limitation_note": "No free public documentation search JSON API is configured for kubernetes.io; inspect official docs directly via link or curated RSS."
+    },
+    {
+      "id": "docker-docs",
+      "name": "Docker Official Documentation",
+      "category": "DevOps / Containers",
+      "homepage": "https://docs.docker.com/",
+      "keywords": ["docker", "container", "dockerfile", "compose", "image", "overlay2", "cgroup"],
+      "api_available": false,
+      "limitation_note": "No free public JSON search API verified for docs.docker.com; official documentation link provided without scraping."
+    },
+    {
+      "id": "terraform-docs",
+      "name": "HashiCorp Terraform Documentation",
+      "category": "Infrastructure as Code",
+      "homepage": "https://developer.hashicorp.com/terraform/docs",
+      "keywords": ["terraform", "iac", "state", "provider", "plan", "apply", "tfstate", "hcl"],
+      "api_available": false,
+      "limitation_note": "No free public JSON search API verified for developer.hashicorp.com; official documentation link provided."
+    },
+    {
+      "id": "ansible-docs",
+      "name": "Ansible Official Documentation",
+      "category": "Automation",
+      "homepage": "https://docs.ansible.com/",
+      "keywords": ["ansible", "playbook", "inventory", "role", "module", "yaml", "idempotent"],
+      "api_available": false,
+      "limitation_note": "No free public JSON search API verified for docs.ansible.com; official documentation link provided."
+    },
+    {
+      "id": "jenkins-docs",
+      "name": "Jenkins Official Documentation",
+      "category": "CI/CD",
+      "homepage": "https://www.jenkins.io/doc/",
+      "keywords": ["jenkins", "pipeline", "jenkinsfile", "agent", "ci/cd", "groovy"],
+      "api_available": false,
+      "limitation_note": "No free public JSON search API verified for jenkins.io; official documentation link provided."
+    },
+    {
+      "id": "aws-docs",
+      "name": "AWS Official Documentation",
+      "category": "Cloud",
+      "homepage": "https://docs.aws.amazon.com/",
+      "keywords": ["aws", "ec2", "eks", "s3", "iam", "alb", "elb", "vpc", "lambda", "cloudwatch"],
+      "api_available": false,
+      "limitation_note": "No unauthenticated public search API verified for docs.aws.amazon.com; official documentation link provided."
+    },
+    {
+      "id": "gcp-docs",
+      "name": "Google Cloud Official Documentation",
+      "category": "Cloud",
+      "homepage": "https://cloud.google.com/docs",
+      "keywords": ["gcp", "google cloud", "gke", "cloud run", "bigquery", "iam"],
+      "api_available": false,
+      "limitation_note": "No unauthenticated public search API verified for cloud.google.com/docs; official documentation link provided."
+    },
+    {
+      "id": "prometheus-docs",
+      "name": "Prometheus Official Documentation",
+      "category": "Observability",
+      "homepage": "https://prometheus.io/docs/introduction/overview/",
+      "keywords": ["prometheus", "promql", "scrape", "alertmanager", "metrics", "exporter"],
+      "api_available": false,
+      "limitation_note": "No free public search API verified for prometheus.io; official documentation link provided."
+    },
+    {
+      "id": "grafana-docs",
+      "name": "Grafana Official Documentation",
+      "category": "Observability",
+      "homepage": "https://grafana.com/docs/",
+      "keywords": ["grafana", "dashboard", "loki", "tempo", "alerting"],
+      "api_available": false,
+      "limitation_note": "No free public search API verified for grafana.com/docs; official documentation link provided."
+    },
+    {
+      "id": "opentelemetry-docs",
+      "name": "OpenTelemetry Official Documentation",
+      "category": "Observability",
+      "homepage": "https://opentelemetry.io/docs/",
+      "keywords": ["opentelemetry", "otel", "trace", "span", "collector", "otlp"],
+      "api_available": false,
+      "limitation_note": "No free public search API verified for opentelemetry.io; official documentation link provided."
+    },
+    {
+      "id": "linux-kernel-docs",
+      "name": "Linux Kernel & Upstream Documentation",
+      "category": "Linux",
+      "homepage": "https://www.kernel.org/doc/html/latest/",
+      "keywords": ["linux", "systemd", "journalctl", "symlink", "oom", "cgroup", "kernel", "proc", "jdk", "java"],
+      "api_available": false,
+      "limitation_note": "No free public search API verified for kernel.org; verify distro-specific documentation (RHEL/Ubuntu/Debian)."
+    },
+    {
+      "id": "huggingface-docs",
+      "name": "Hugging Face Documentation",
+      "category": "AI Engineering",
+      "homepage": "https://huggingface.co/docs",
+      "keywords": ["hugging face", "huggingface", "transformers", "tokenizer", "embedding", "llm"],
+      "api_available": false,
+      "limitation_note": "Hugging Face docs pages do not expose an unauthenticated docs search API without scraping; link provided."
+    },
+    {
+      "id": "langchain-docs",
+      "name": "LangChain Documentation",
+      "category": "AI Engineering",
+      "homepage": "https://python.langchain.com/docs/introduction/",
+      "keywords": ["langchain", "langgraph", "rag", "retriever", "chain", "agent"],
+      "api_available": false,
+      "limitation_note": "No unauthenticated docs search API verified; official documentation link provided."
+    },
+    {
+      "id": "llamaindex-docs",
+      "name": "LlamaIndex Documentation",
+      "category": "AI Engineering",
+      "homepage": "https://docs.llamaindex.ai/",
+      "keywords": ["llamaindex", "vector index", "rag", "query engine"],
+      "api_available": false,
+      "limitation_note": "No unauthenticated docs search API verified; official documentation link provided."
+    },
+    {
+      "id": "github-docs",
+      "name": "GitHub Official Documentation",
+      "category": "General / CI/CD",
+      "homepage": "https://docs.github.com/",
+      "keywords": ["github", "actions", "workflow", "pull request", "pages", "branch protection"],
+      "api_available": false,
+      "limitation_note": "Official docs homepage provided; public REST API searches open-source issues only."
+    }
+  ]
+}

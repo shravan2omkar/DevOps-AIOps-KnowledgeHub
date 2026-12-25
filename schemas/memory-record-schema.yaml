@@ -1,0 +1,15 @@
+memory_id:
+memory_type: session | repository | user
+title:
+summary:
+source_artifacts: []
+evidence_state: REAL | RECONSTRUCTED | SYNTHETIC | KNOWN_FACT | UNVERIFIED
+confidence: low | medium | high
+owner:
+verified_at:
+expires_at:
+superseded_by:
+contradicted_by: []
+sensitive: true | false
+retention:
+audit_note:

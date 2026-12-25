@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise Platform Commander — Execution Status</title>
+  <style>
+    :root { --navy:#0f172a; --blue:#2563eb; --green:#16a34a; --amber:#d97706; --red:#dc2626; --gray:#64748b; --light:#f8fafc; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; background:#eef2f7; color:#172033; }
+    header { background:var(--navy); color:white; padding:24px 32px; }
+    header h1 { margin:0; font-size:24px; }
+    main { max-width:1500px; margin:auto; padding:24px; }
+    .cards { display:grid; grid-template-columns:repeat(5,minmax(140px,1fr)); gap:12px; margin-bottom:20px; }
+    .card { background:white; border-radius:10px; padding:18px; box-shadow:0 2px 8px #0001; border-top:5px solid var(--gray); }
+    .card strong { display:block; font-size:30px; }
+    .card span { color:var(--gray); font-weight:700; }
+    .card.completed { border-color:var(--green); } .card.in-progress { border-color:var(--blue); } .card.blocked { border-color:var(--red); } .card.pending { border-color:var(--amber); } .card.future { border-color:var(--gray); }
+    .panel { background:white; border-radius:10px; padding:18px; margin-bottom:20px; box-shadow:0 2px 8px #0001; }
+    table { width:100%; border-collapse:collapse; } th,td { text-align:left; border-bottom:1px solid #e2e8f0; padding:10px; vertical-align:top; } th { background:#f8fafc; }
+    .badge { display:inline-block; border-radius:999px; padding:4px 8px; font-size:12px; font-weight:700; }
+    .badge.completed { background:#dcfce7; color:#166534; } .badge.in-progress { background:#dbeafe; color:#1d4ed8; } .badge.blocked { background:#fee2e2; color:#991b1b; } .badge.pending { background:#fef3c7; color:#92400e; } .badge.future { background:#e2e8f0; color:#475569; }
+    .next { font-size:16px; border-left:5px solid var(--blue); }
+  </style>
+</head>
+<body>
+<header><h1>Enterprise Platform Commander — Executive Execution Status</h1></header>
+<main>
+  <div class="cards"><div class="card completed"><strong>21</strong><span>COMPLETED</span></div><div class="card in-progress"><strong>3</strong><span>IN PROGRESS</span></div><div class="card blocked"><strong>3</strong><span>BLOCKED</span></div><div class="card pending"><strong>4</strong><span>PENDING</span></div><div class="card future"><strong>2</strong><span>FUTURE</span></div></div>
+  <section class="panel next"><h2>Highest-Value Next Action</h2><p><strong>EPC-006</strong> - Migrate and revalidate HTTP and legacy issue library<br>Upgrade the HTTP issue library one authoritative article at a time.</p></section>
+  <section class="panel"><h2>Execution Tasks</h2><div style="overflow:auto"><table><thead><tr><th>ID</th><th>Task</th><th>Category</th><th>Status</th><th>Business Value</th><th>Artifacts</th><th>Validation / Dependency</th></tr></thead><tbody>
+        <tr>
+          <td>EPC-001</td>
+          <td>Enterprise agent governance and master prompt</td>
+          <td>Agent</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Provides an evidence-led, enterprise-operating instruction set.</td>
+          <td>MASTER_SYSTEM_PROMPT.md<br>MASTER_EXECUTION_SYSTEM.md<br>.github/copilot-instructions.md<br>.github/agents/platform-intelligence.agent.md</td>
+          <td>Repository QA passed on 2026-12-11.</td>
+        </tr>
+        <tr>
+          <td>EPC-002</td>
+          <td>Evidence and GOAT operating framework</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Standardizes diagnosis, evidence, closure, and prevention.</td>
+          <td>docs/standards/GOAT_TROUBLESHOOTING_GUIDE.md<br>docs/standards/INCIDENT_CLOSURE_CHECKLIST.md<br>docs/standards/EVIDENCE_AND_SCENARIO_STANDARD.md<br>docs/agent-system/OPERATING_PROCEDURE.md</td>
+          <td>Artifacts exist and pass repository QA.</td>
+        </tr>
+        <tr>
+          <td>EPC-003</td>
+          <td>Reusable templates, schemas, and custom agents</td>
+          <td>Automation</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Reduces repeat work and improves consistent engineering decisions.</td>
+          <td>templates<br>schemas<br>.github/agents<br>.github/prompts<br>.github/skills</td>
+          <td>Customization frontmatter and JSON/YAML basics validate.</td>
+        </tr>
+        <tr>
+          <td>EPC-004</td>
+          <td>Repository quality validator</td>
+          <td>Automation</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Prevents broken links, secret patterns, invalid metadata, and customization drift.</td>
+          <td>scripts/validate_repository.py<br>.github/workflows/repository-quality.yml<br>build-enterprise-knowledgehub.ps1</td>
+          <td>Repository QA passed with the current Markdown and customization files.</td>
+        </tr>
+        <tr>
+          <td>EPC-005</td>
+          <td>Execution tracking and pending-work engine</td>
+          <td>Dashboard</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Provides executive visibility into completed, in-progress, blocked, pending, and future work.</td>
+          <td>artifacts/execution-tracking.json<br>scripts/generate_execution_status.py<br>artifacts/execution-status.json<br>dashboards/execution-status.html</td>
+          <td>Registry, generator, JSON summary, and HTML dashboard were generated and validated successfully on 2026-12-11.</td>
+        </tr>
+        <tr>
+          <td>EPC-006</td>
+          <td>Migrate and revalidate HTTP and legacy issue library</td>
+          <td>Knowledge</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Creates a substantial, navigable troubleshooting knowledge asset.</td>
+          <td>issues<br>knowledge/http-errors<br>templates/issue-template.md</td>
+          <td>Partial migration exists; many articles remain generic or unreviewed.</td>
+        </tr>
+        <tr>
+          <td>EPC-007</td>
+          <td>Real or authorized incident evidence corpus</td>
+          <td>Incident</td>
+          <td><span class="badge blocked">BLOCKED</span></td>
+          <td>Enables accurate RCA, portfolio claims, prevention, and AI memory.</td>
+          <td>incidents</td>
+          <td>Not possible until authorized evidence is supplied.</td>
+        </tr>
+        <tr>
+          <td>EPC-008</td>
+          <td>External MCP and API connectors</td>
+          <td>Connector</td>
+          <td><span class="badge blocked">BLOCKED</span></td>
+          <td>Enables live evidence collection from approved operational systems.</td>
+          <td>connectors<br>docs/agent-system/CONNECTOR_SETUP_GUIDE.md<br>schemas/connector-capability-schema.yaml</td>
+          <td>Policies and schemas exist; no connector is configured or tested.</td>
+        </tr>
+        <tr>
+          <td>EPC-009</td>
+          <td>Human technical and public-release review</td>
+          <td>Governance</td>
+          <td><span class="badge blocked">BLOCKED</span></td>
+          <td>Prevents unsupported publication and public security exposure.</td>
+          <td>CONTRIBUTING.md<br>SECURITY.md<br>CODE_OF_CONDUCT.md<br>LICENSE</td>
+          <td>Governance exists; human technical review and release approval remain open.</td>
+        </tr>
+        <tr>
+          <td>EPC-010</td>
+          <td>Meaningful reviewed knowledge corpus</td>
+          <td>Knowledge</td>
+          <td><span class="badge pending">PENDING</span></td>
+          <td>Provides reusable, enterprise-grade technical and troubleshooting depth.</td>
+          <td>01-fundamentals<br>02-troubleshooting<br>05-patterns<br>06-runbooks<br>knowledge</td>
+          <td>No activation-ready corpus threshold is yet met.</td>
+        </tr>
+        <tr>
+          <td>EPC-011</td>
+          <td>Dashboards and operational presentations</td>
+          <td>Presentation</td>
+          <td><span class="badge pending">PENDING</span></td>
+          <td>Creates executive and operational views of coverage, incident, and reliability state.</td>
+          <td>dashboards<br>presentations<br>executive-reports</td>
+          <td>Folders exist; a mature dashboard and presentation portfolio is not complete.</td>
+        </tr>
+        <tr>
+          <td>EPC-012</td>
+          <td>Controlled production automation</td>
+          <td>Automation</td>
+          <td><span class="badge future">FUTURE</span></td>
+          <td>Enables safe, approved remediation and validated runbook execution.</td>
+          <td>automations<br>runbooks</td>
+          <td>Deferred until runbooks and target environments are proven.</td>
+        </tr>
+        <tr>
+          <td>EPC-013</td>
+          <td>Semantic retrieval and operational memory</td>
+          <td>AIOps</td>
+          <td><span class="badge future">FUTURE</span></td>
+          <td>Enables evidence-grounded retrieval across incidents, patterns, runbooks, and controls.</td>
+          <td>knowledge-base<br>schemas/memory-record-schema.yaml<br>schemas/knowledge-record-schema.yaml</td>
+          <td>Deferred until corpus, provenance, and retrieval test gates are satisfied.</td>
+        </tr>
+        <tr>
+          <td>EPC-014</td>
+          <td>Local searchable knowledge portal</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Lets engineers find source-backed repository knowledge by symptom, error, technology, or concept.</td>
+          <td>search/index.html<br>search/app.js<br>search/styles.css<br>search/knowledge-index.json<br>scripts/build_search_index.py<br>scripts/validate_repository.py<br>tests/test_build_search_index.py<br>docs/agent-system/MVP_ROADMAP.md</td>
+          <td>Four focused unit tests passed; the current index covers 73 Markdown records; local HTTP and browser search smoke checks passed.</td>
+        </tr>
+        <tr>
+          <td>EPC-015</td>
+          <td>Consolidating project charter and topic framework</td>
+          <td>Governance</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes the product purpose, current maturity, future agent goal, and reusable knowledge-response method consistent across the repository.</td>
+          <td>MASTER_EXECUTION_SYSTEM.md<br>MASTER_SYSTEM_PROMPT.md<br>README.md<br>KNOWLEDGE_MAP.md<br>PROJECT_STATE.md<br>ROADMAP.md<br>DECISION_LOG.md<br>COVERAGE_MATRIX.md<br>ACTIVITY_LEDGER.md<br>.github/copilot-instructions.md<br>.github/agents/platform-intelligence.agent.md<br>docs/agent-system/OPERATING_PROCEDURE.md</td>
+          <td>Repository QA passed: 71 Markdown files, 18 customization files, and execution tracking validated.</td>
+        </tr>
+        <tr>
+          <td>EPC-016</td>
+          <td>Integrating DevOps-AIOps operating prompt</td>
+          <td>Agent</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Combines source evaluation, practical diagnostics, incident intelligence, architecture, automation, and leadership guidance under one evidence-grounded agent persona.</td>
+          <td>MASTER_SYSTEM_PROMPT.md<br>MASTER_EXECUTION_SYSTEM.md<br>README.md<br>PROJECT_STATE.md<br>DECISION_LOG.md<br>COVERAGE_MATRIX.md<br>.github/agents/platform-intelligence.agent.md</td>
+          <td>Four focused tests passed; repository QA passed with 71 Markdown files, 18 customization files, and execution tracking validated.</td>
+        </tr>
+        <tr>
+          <td>EPC-017</td>
+          <td>Expanding knowledge acquisition and error records</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes technical source quality, knowledge gaps, domain coverage, and issue-record provenance explicit and reusable.</td>
+          <td>MASTER_SYSTEM_PROMPT.md<br>MASTER_EXECUTION_SYSTEM.md<br>templates/issue-template.md<br>schemas/issue-schema.yaml<br>COVERAGE_MATRIX.md<br>DECISION_LOG.md</td>
+          <td>Four focused tests passed; repository QA passed with 71 Markdown files, 18 customization files, and execution tracking validated.</td>
+        </tr>
+        <tr>
+          <td>EPC-018</td>
+          <td>Defining knowledge-source collection strategy</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Prioritizes higher-quality technical sources while protecting provenance, privacy, licensing, and evidence integrity.</td>
+          <td>MASTER_SYSTEM_PROMPT.md<br>MASTER_EXECUTION_SYSTEM.md<br>README.md<br>docs/agent-system/MVP_ROADMAP.md<br>connectors/README.md<br>PROJECT_STATE.md<br>COVERAGE_MATRIX.md</td>
+          <td>Repository QA passed: 71 Markdown files, 18 customization files, and execution tracking validated; no external source was fetched and no collector was implemented.</td>
+        </tr>
+        <tr>
+          <td>EPC-019</td>
+          <td>Implementing approved source-specific knowledge collectors</td>
+          <td>Knowledge</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Creates a controlled, provenance-preserving path to expand the reviewed and searchable knowledge corpus.</td>
+          <td>scripts/collect_knowledge_sources.py<br>connectors/knowledge-sources.json<br>schemas/knowledge-source-item-schema.yaml<br>tests/test_collect_knowledge_sources.py<br>connectors/README.md<br>docs/agent-system/MVP_ROADMAP.md<br>artifacts/knowledge-source-intake-2026-12-12.json</td>
+          <td>17 repository unit tests passed; repository QA passed with 71 Markdown files, 18 customization files, and execution tracking validated; bounded refresh queried 14 enabled sources and collected 25 metadata-only records across 13 sources with zero failures or warnings.</td>
+        </tr>
+        <tr>
+          <td>EPC-020</td>
+          <td>Creating role-aware platform discovery questionnaire</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Provides a reusable, privacy-aware way to discover engineering knowledge and workflow needs across experience levels and disciplines.</td>
+          <td>templates/platform-discovery-questionnaire.md<br>README.md<br>KNOWLEDGE_MAP.md</td>
+          <td>Repository QA, search-index generation, execution-status generation, and focused questionnaire checks passed.</td>
+        </tr>
+        <tr>
+          <td>EPC-021</td>
+          <td>Drafting project-owner questionnaire responses</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes project intent explicit while preventing unverified audience assumptions from being presented as research findings.</td>
+          <td>project-discovery/project-owner-draft-response.md<br>templates/platform-discovery-questionnaire.md<br>README.md<br>KNOWLEDGE_MAP.md</td>
+          <td>Repository QA, focused evidence-status checks, search-index generation, and execution-status generation passed.</td>
+        </tr>
+        <tr>
+          <td>EPC-022</td>
+          <td>Hardening the starter-content bootstrap</td>
+          <td>Automation</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Prevents the bootstrap utility from silently replacing authored knowledge and makes generated guidance safer to reuse.</td>
+          <td>bootstrap-v2.ps1<br>README.md<br>PROJECT_STATE.md<br>ACTIVITY_LEDGER.md</td>
+          <td>Windows PowerShell temporary-clone checks passed for -WhatIf, first creation, skip-existing, overwrite preview, explicit overwrite, and invocation from outside the repository working directory.</td>
+        </tr>
+        <tr>
+          <td>EPC-023</td>
+          <td>Adding unit tests to pull-request CI</td>
+          <td>Automation</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Runs the existing test suite automatically so regressions are caught before repository changes are merged.</td>
+          <td>.github/workflows/repository-quality.yml<br>README.md<br>tests</td>
+          <td>The local unittest suite passes with 17 tests; the workflow is configured to run it on Python 3.12.</td>
+        </tr>
+        <tr>
+          <td>EPC-024</td>
+          <td>Creating a truthful project progress snapshot</td>
+          <td>Presentation</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes project maturity and next steps understandable without overstating deployment, adoption, or incident outcomes.</td>
+          <td>artifacts/platform-progress-snapshot.svg<br>README.md<br>KNOWLEDGE_MAP.md<br>PROJECT_STATE.md<br>ACTIVITY_LEDGER.md</td>
+          <td>Repository QA passed; the SVG states its date, source basis, claims, limitations, local-only status, and future gates.</td>
+        </tr>
+        <tr>
+          <td>EPC-025</td>
+          <td>Strengthening the JDK learning and troubleshooting path</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Helps new learners and operators distinguish installed packages, shell resolution, and application runtime state before considering a controlled change.</td>
+          <td>01-fundamentals/linux/jdk-lifecycle-management.md<br>02-troubleshooting/linux/jdk-version-drift.md<br>06-runbooks/jdk-standardization-runbook.md<br>COVERAGE_MATRIX.md<br>PROJECT_STATE.md<br>ROADMAP.md<br>ACTIVITY_LEDGER.md</td>
+          <td>Repository QA passed for 73 Markdown and 18 customization files; all 17 Python unit tests passed. Linux command behavior and runbook execution were not tested.</td>
+        </tr>
+        <tr>
+          <td>EPC-026</td>
+          <td>Building the local guided troubleshooting workflow</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Provides beginner-to-advanced, source-linked investigation journeys for JDK drift and HTTP 500/502/503 without asserting unsupported root causes.</td>
+          <td>search/index.html<br>search/app.js<br>search/troubleshooting.js<br>search/troubleshooting-core.mjs<br>search/troubleshooting-catalog.json<br>search/knowledge-index.json<br>scripts/build_search_index.py<br>tests/test_build_search_index.py<br>tests/test_troubleshooting_core.mjs<br>issues/HTTP-500.md<br>issues/HTTP-502-Bad-Gateway.md<br>issues/HTTP-503.md<br>02-troubleshooting/linux/jdk-version-drift.md</td>
+          <td>Search index rebuilt for 73 Markdown documents; all 19 Python tests, 4 Node tests, and JavaScript syntax checks passed; repository QA passed; local HTTP smoke returned 200 for portal assets, the index/catalog, and all 12 guide/source paths.</td>
+        </tr>
+        <tr>
+          <td>EPC-027</td>
+          <td>Manually verifying the guided workflow in a browser</td>
+          <td>Validation</td>
+          <td><span class="badge pending">PENDING</span></td>
+          <td>Confirms the local page can be navigated from selection through linked source evidence and audience-depth changes.</td>
+          <td>search/index.html<br>search/troubleshooting.js</td>
+          <td>Headless Chrome interaction validation passed; a manual usability review has not been performed.</td>
+        </tr>
+        <tr>
+          <td>EPC-028</td>
+          <td>Verifying JDK troubleshooting on a controlled Linux host</td>
+          <td>Runbook</td>
+          <td><span class="badge pending">PENDING</span></td>
+          <td>Checks distribution-specific JDK diagnostics and service-runtime validation in a safe non-production environment.</td>
+          <td>02-troubleshooting/linux/jdk-version-drift.md<br>06-runbooks/jdk-standardization-runbook.md</td>
+          <td>Not executed; Linux runtime verification remains explicitly pending.</td>
+        </tr>
+        <tr>
+          <td>EPC-029</td>
+          <td>Implementing the accessible learning-level selector</td>
+          <td>User Experience</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes beginner, engineer, and advanced troubleshooting guidance immediately discoverable and usable by mouse, keyboard, touch, and assistive technology.</td>
+          <td>search/index.html<br>search/styles.css<br>search/troubleshooting.js<br>search/troubleshooting-core.mjs<br>tests/test_troubleshooting_core.mjs<br>PROJECT_STATE.md<br>COVERAGE_MATRIX.md<br>ACTIVITY_LEDGER.md</td>
+          <td>All 19 Python tests and 6 Node tests passed; repository QA validated 73 Markdown and 18 customization files. Headless Chrome verified JDK beginner fundamentals; all three levels for HTTP 500/502/503; technology, problem, and step persistence; keyboard radio navigation and visible focus; source navigation; and no horizontal overflow at 360px.</td>
+        </tr>
+        <tr>
+          <td>EPC-030</td>
+          <td>Building source-linked visual troubleshooting journeys</td>
+          <td>User Experience</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes JDK and HTTP troubleshooting easier to understand through interactive, audience-specific visual flows while preserving evidence provenance.</td>
+          <td>search/index.html<br>search/styles.css<br>search/troubleshooting.js<br>search/visual-learning.mjs<br>search/knowledge-index.json<br>tests/test_troubleshooting_core.mjs<br>tests/test_visual_learning.mjs<br>README.md<br>KNOWLEDGE_MAP.md<br>COVERAGE_MATRIX.md<br>PROJECT_STATE.md<br>ROADMAP.md<br>ACTIVITY_LEDGER.md</td>
+          <td>Search index rebuilt for 73 Markdown files; 19 Python tests and 12 Node tests passed; repository QA validated 73 Markdown files and 18 customization files; JavaScript syntax checks passed; headless Chrome validated all 12 guide/level combinations, source links, click/keyboard interactions, selection persistence, and no horizontal overflow at 320px, 360px, 480px, and 760px.</td>
+        </tr>
+        <tr>
+          <td>EPC-031</td>
+          <td>Creating a local HTML portal launch page</td>
+          <td>User Experience</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Makes the interactive HTML troubleshooting experience discoverable when users open the local repository server.</td>
+          <td>index.html<br>search/index.html<br>tests/test_visual_learning.mjs<br>PROJECT_STATE.md<br>COVERAGE_MATRIX.md<br>ACTIVITY_LEDGER.md</td>
+          <td>The root route and portal assets returned HTTP 200; 13 Node tests passed; headless Chrome opened the root page, followed its portal link, rendered three learning-level controls and JDK visual nodes, and verified the Beginner view.</td>
+        </tr>
+        <tr>
+          <td>EPC-032</td>
+          <td>Transforming the portal into an interactive Engineering Intelligence Platform</td>
+          <td>User Experience</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Delivers a cohesive, visual-first HTML learning experience with animations, educational simulations, clickable architecture, and HTML-first navigation without opening raw Markdown.</td>
+          <td>index.html<br>search/index.html<br>search/styles.css<br>search/app.js<br>search/portal-core.mjs<br>search/portal-ui.mjs<br>search/animations.mjs<br>search/simulator.mjs<br>search/architecture-explorer.mjs<br>search/knowledge-reader.mjs<br>search/knowledge-reader-core.mjs<br>presentations/portfolio-showcase-plan.md<br>tests/test_portal_transformation.mjs</td>
+          <td>20 Python unit tests, 26 Node tests, repository QA, and headless Chrome CDP end-to-end validation across all 7 views, theme toggle, level switching, SVG animations, 11-stage simulator, clickable architecture, Topic Reader + Mermaid SVG, Back/Forward history, and 360px responsive layout passed with zero console/page errors.</td>
+        </tr>
+        <tr>
+          <td>EPC-033</td>
+          <td>Adding evidence-based Q&amp;A, external discovery, SQLite knowledge memory, and privacy analytics</td>
+          <td>Knowledge</td>
+          <td><span class="badge completed">COMPLETED</span></td>
+          <td>Turns unanswered engineering questions into curated, deduplicated, human-verified knowledge while protecting user privacy and securing LAN/static deployments.</td>
+          <td>scripts/portal_server.py<br>scripts/qa_engine.py<br>scripts/external_discovery.py<br>scripts/knowledge_store.py<br>scripts/privacy_security.py<br>connectors/external-qa-sources.json<br>search/qa-assistant.mjs<br>search/analytics-client.mjs<br>search/admin-governance.mjs<br>scripts/portal-watchdog.ps1<br>tests/test_intelligence_platform.py</td>
+          <td>28 Python tests, 30 Node tests, repository QA (74 Markdown, 18 customization files), LAN 200/403 security verification, and 9-pass headless Chrome validation passed with zero console/page errors.</td>
+        </tr></tbody></table></div></section>
+  <section class="panel"><h2>Repository Health</h2><table><thead><tr><th>Area</th><th>Status</th><th>Evidence</th></tr></thead><tbody>
+        <tr>
+          <td>Architecture Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Agent and repository architecture exists; domain architecture coverage is incomplete.</td>
+        </tr>
+        <tr>
+          <td>Knowledge Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Source-linked visual journeys cover JDK drift and HTTP 500/502/503 at three audience levels; manual usability review, Linux technical verification, and broader domain coverage remain incomplete.</td>
+        </tr>
+        <tr>
+          <td>Public Source Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>A bounded refresh queried 14 enabled sources and captured 25 unreviewed metadata records across 13 sources; product documentation, Reddit, GitHub Discussions, and other feeds remain manual-only.</td>
+        </tr>
+        <tr>
+          <td>Automation Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>QA and safe builders exist; production automation is unimplemented or deferred.</td>
+        </tr>
+        <tr>
+          <td>Dashboard Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Execution dashboard exists; mature operational dashboards with validated service data remain incomplete.</td>
+        </tr>
+        <tr>
+          <td>Presentation Coverage</td>
+          <td><span class="badge pending">PENDING</span></td>
+          <td>No mature public presentation portfolio exists.</td>
+        </tr>
+        <tr>
+          <td>Incident Coverage</td>
+          <td><span class="badge blocked">BLOCKED</span></td>
+          <td>Authorized real incident evidence is missing.</td>
+        </tr>
+        <tr>
+          <td>Runbook Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>JDK runbook now defines scope, stop conditions, and layered validation; controlled Linux execution and service-specific checks remain unverified.</td>
+        </tr>
+        <tr>
+          <td>Portfolio Coverage</td>
+          <td><span class="badge in-progress">IN_PROGRESS</span></td>
+          <td>Enterprise governance and portfolio structure exist; reviewed case studies are incomplete.</td>
+        </tr></tbody></table></section>
+</main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+record_id:
+title:
+domain:
+category: fundamentals | troubleshooting | incident | pattern | runbook | automation | prevention | leadership | ai-knowledge
+scenario: REAL | RECONSTRUCTED | SYNTHETIC | KNOWN_FACT | UNVERIFIED
+status: draft | review | published | deprecated
+test_status: untested | test-environment | staging | production-approved
+owner:
+reviewer:
+created_at:
+last_reviewed:
+freshness:
+  valid_from:
+  expires_at:
+source_artifacts: []
+evidence_ids: []
+confidence: low | medium | high
+verified_claims: []
+unverified_claims: []
+contradictions: []
+supersedes:
+superseded_by:
+related_incidents: []
+related_patterns: []
+related_runbooks: []
+prevention_controls: []
+automation_candidate:
+  eligible: true | false
+  mutation_boundary:
+  approval_required:
+  tested:
+sensitivity:
+  secret_free:
+  customer_sensitive:
+  internal_only:
+retrieval:
+  searchable:
+  citation_required:
+  stale_warning:

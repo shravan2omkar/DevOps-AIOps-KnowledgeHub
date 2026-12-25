@@ -1,0 +1,23 @@
+record_id:
+source_id:
+publisher:
+source_group: official_documentation | first_party_engineering | public_status | community | issue_tracker
+source_type: official_documentation | engineering_blog | incident_status | community_qna | issue_tracker
+retrieval_method: rss | statuspage_v2 | stackexchange | github_search
+source_reference:
+source_access_reviewed_at:
+title:
+source_url:
+published_at:
+updated_at:
+collected_at:
+triage_status: UNREVIEWED | REVIEWED | REJECTED
+metadata_only: true
+tags: []
+score:
+is_answered:
+repository:
+state:
+labels: []
+status:
+impact:

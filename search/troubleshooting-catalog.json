@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "guides": [
+    {
+      "id": "jdk-version-drift",
+      "title": "JDK version drift",
+      "technology_id": "java-linux",
+      "technology": "Java / Linux",
+      "problem": "An endpoint or service may use a JDK that differs from its approved target.",
+      "search_terms": ["JDK", "Java", "version drift", "JAVA_HOME", "symlink"],
+      "path": "02-troubleshooting/linux/jdk-version-drift.md",
+      "related_paths": [
+        "01-fundamentals/linux/jdk-lifecycle-management.md",
+        "05-patterns/configuration/jdk-version-drift.md",
+        "06-runbooks/jdk-standardization-runbook.md",
+        "08-prevention/jdk-compliance-control.md",
+        "10-ai/jdk-lifecycle-knowledge-record.md"
+      ]
+    },
+    {
+      "id": "http-500",
+      "title": "HTTP 500 — Internal Server Error",
+      "technology_id": "http",
+      "technology": "HTTP",
+      "problem": "A server reports an unexpected condition while handling a request.",
+      "search_terms": ["500", "internal server error", "application exception"],
+      "path": "issues/HTTP-500.md",
+      "related_paths": ["knowledge/http-errors/500-Internal-Server-Error.md"]
+    },
+    {
+      "id": "http-502",
+      "title": "HTTP 502 — Bad Gateway",
+      "technology_id": "http",
+      "technology": "HTTP",
+      "problem": "A gateway or proxy reports an invalid response from an inbound server.",
+      "search_terms": ["502", "bad gateway", "proxy", "upstream"],
+      "path": "issues/HTTP-502-Bad-Gateway.md",
+      "related_paths": ["knowledge/http-errors/502-Bad-Gateway.md"]
+    },
+    {
+      "id": "http-503",
+      "title": "HTTP 503 — Service Unavailable",
+      "technology_id": "http",
+      "technology": "HTTP",
+      "problem": "A server is currently unable to handle a request.",
+      "search_terms": ["503", "service unavailable", "overload", "Retry-After"],
+      "path": "issues/HTTP-503.md",
+      "related_paths": ["knowledge/http-errors/503-Service-Unavailable.md"]
+    }
+  ]
+}
